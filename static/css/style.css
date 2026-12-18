@@ -1,4 +1,4 @@
-/* Last update: 2026-10-03 */
+/* Last update: 2026-12-18 */
 
 :root {
     --font-serif: "Palatino", "Palatino Linotype", var(--bs-font-sans-serif);
@@ -198,4 +198,8 @@ ol.lowerlatin {
 
 #footer a {
     color: inherit;
+}
+
+pagefind-modal-trigger {
+    width: 250px !important;
 }
