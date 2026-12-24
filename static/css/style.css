@@ -1,4 +1,4 @@
-/* Last update: 2026-12-18 */
+/* Last update: 2026-12-24 */
 
 :root {
     --font-serif: "Palatino", "Palatino Linotype", var(--bs-font-sans-serif);
@@ -201,5 +201,5 @@ ol.lowerlatin {
 }
 
 pagefind-modal-trigger {
-    width: 250px !important;
+    width: 300px !important;
 }
