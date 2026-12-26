@@ -27,6 +27,10 @@ abhinandati [欢喜](/digha/01/3/#149)
 
 āyatana [入处 1](/visuddhimagga/15/#4), [2](/digha/01/3/#144)
 
+### U
+
+uposatha [布萨](/digha/02/1/)
+
 ### E
 
 evaṃ me sutaṃ [如是我闻 1](/digha/01/1/#1), [2](/khuddaka/suttanipata/104/)
