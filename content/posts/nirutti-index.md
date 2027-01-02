@@ -71,6 +71,8 @@ puthujjana [凡夫](/digha/01/2/#7)
 
 bhagavā [世尊 1](/visuddhimagga/07/#53), [2](/digha/01/1/#1)
 
+bhaya [怖畏](/digha/02/1/#159)
+
 ### M
 
 māṇava [学童 1](/digha/01/1/#1), [2](/khuddaka/suttanipata/305/)
